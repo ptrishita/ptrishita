@@ -1,6 +1,6 @@
 <div align="center">
   <!-- 1. Banner -->
-  <img src="https://cdn.pixabay.com/photo/2023/08/15/13/39/banner-8191974_1280.png" />
+  <img src="assets/banner.png" />
 
   <!-- 2. Name -->
   <h1>Hi there, I'm Trishita Paul! <img src="https://media.tenor.com/Wx9IEmZZXSoAAAAj/hi.gif" width="32" height="32" /></h1>
@@ -10,7 +10,7 @@
 </div>
 
 <!-- 4. Intro Image (Floated to the right) -->
-<img align="right" src="https://img.freepik.com/free-vector/girl-using-laptop-with-binary-code_1308-114505.jpg" width="300" />
+<img align="right" src="assets/girl-using-laptop-with-binary-code.jpg" width="300" />
 
 <!-- 5. Bio Paragraph -->
 <p>
@@ -203,7 +203,7 @@ Deep learning app using transfer learning
     </td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/c65be36f-f5a7-4120-9251-d5bb73f52326">
-        <img src="https://images.credly.com/images/e3f85edd-57d4-4585-9311-7b99b3bc7a75/blob" width="150" alt="AWS Cloud Quest: Generative AI Architect"/>
+        <img src="https://images.credly.com/images/e3f85edd-57d4-4585-9311-7b99b3bc7a75/blob" width="100" alt="AWS Cloud Quest: Generative AI Architect"/>
       </a><br>
     </td>
   </tr>
@@ -233,7 +233,7 @@ Deep learning app using transfer learning
     </td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/09f99f45-ada5-4e99-92ad-b256ee165c50">
-        <img src="https://images.credly.com/size/680x680/images/5bd2d506-c95c-4766-a5b1-8da62a3a23b2/blob" width="150" alt="Google AI Professional Certificate"/>
+        <img src="assets/ai_professional_badge.gif" width="90" alt="Google AI Professional Certificate"/>
       </a><br>
     </td>    
   </tr>
@@ -248,7 +248,7 @@ Deep learning app using transfer learning
     </td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/55428c11-a795-4930-b650-3e245f4ac7bc">
-        <img src="https://images.credly.com/size/680x680/images/8c2bc981-5865-436f-ac4d-6bd1a60d5d4a/Coursera_20Introduction_20to_20Data_20Science_20Spec.png" width="150" alt="Introduction to Data Science Specialization"/>
+        <img src="assets/intro_to_data_science.png" width="150" alt="Introduction to Data Science Specialization"/>
       </a><br>
     </td>
     <td align="center" width="96">
