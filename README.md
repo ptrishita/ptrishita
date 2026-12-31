@@ -3,7 +3,7 @@
   <img src="assets/banner.png" />
 
   <!-- 2. Name -->
-  <h1>Hi there, I'm Trishita Paul! <img src="https://media.tenor.com/Wx9IEmZZXSoAAAAj/hi.gif" width="32" height="32" /></h1>
+  <h1>Hi there, I'm Trishita Paul! <img src="assets/waving_gif.gif" width="32" height="32" /></h1>
 
   <!-- 3. The Typing SVG (Dynamic Subtitle) -->
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=A855F7&center=true&vCenter=true&width=750&height=50&lines=Entry-Level%20Data%20Scientist;AI/ML%20Engineer%20(Fresher);Open%20Source%20Contributor" alt="Typing SVG" />
@@ -118,53 +118,53 @@ Deep learning app using transfer learning
   <!-- Section 1: Programming -->
   <tr>
     <td align="center" rowspan="1"><b>Programming<br>Languages</b></td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/python-icon.svg" width="50"/><br>Python</td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="50"/><br>SQL</td>
-    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" width="50"/><br>R</td>
+    <td align="center" width="96"><img src="assets/tech_stack/Python.webp" width="50"/><br>Python</td>
+    <td align="center" width="96"><img src="assets/tech_stack/SQL.webp" width="50"/><br>SQL</td>
+    <td align="center" width="96"><img src="assets/tech_stack/R.webp" width="50"/><br>R</td>
     <td colspan="3"></td> 
   </tr>
 
   <!-- Section 2: Data Science -->
   <tr>
     <td align="center" rowspan="1"><b>Data Analysis &<br>Visualization</b></td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="50"/><br>NumPy</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="50"/><br>Pandas</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="50"/><br>Matplotlib</td>
-    <td align="center" width="96"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="50"/><br>Seaborn</td>
-    <td align="center" width="96"><img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" width="50"/><br>Excel</td>
-    <td align="center" width="96"><img src="https://img.icons8.com/color/48/power-bi.png" width="50"/><br>Power BI</td>
+    <td align="center" width="96"><img src="assets/tech_stack/Numpy.jpg" width="50"/><br>NumPy</td>
+    <td align="center" width="96"><img src="assets/tech_stack/Pandas.png" width="50"/><br>Pandas</td>
+    <td align="center" width="96"><img src="assets/tech_stack/Matplotlib.png" width="50"/><br>Matplotlib</td>
+    <td align="center" width="96"><img src="assets/tech_stack/Seaborn.png" width="50"/><br>Seaborn</td>
+    <td align="center" width="96"><img src="assets/tech_stack/Excel.png" width="50"/><br>Excel</td>
+    <td align="center" width="96"><img src="assets/tech_stack/Power_BI.png" width="50"/><br>Power BI</td>
   </tr>
 
   <!-- Section 3: ML & AI -->
   <tr>
     <td align="center" rowspan="1"><b>Machine<br>Learning & AI</b></td>
-    <td align="center" width="96"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="50"/><br>Scikit-learn</td>
-    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="50"/><br>TensorFlow</td>
-    <td align="center" width="96"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Keras_logo.svg" width="50"/><br>Keras</td>
-    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="50"/><br>PyTorch</td>
-    <td align="center" width="96"><img src="https://img.icons8.com/fluency/48/artificial-intelligence.png" width="55"/><br>NLP</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/chatgpt.svg" width="40"/><br>Prompt Engineering</td>    
+    <td align="center" width="96"><img src="assets/tech_stack/Scikit-learn.png" width="50"/><br>Scikit-learn</td>
+    <td align="center" width="96"><img src="assets/tech_stack/TensorFlow.png" width="50"/><br>TensorFlow</td>
+    <td align="center" width="96"><img src="assets/tech_stack/Keras.png" width="50"/><br>Keras</td>
+    <td align="center" width="96"><img src="assets/tech_stack/PyTorch.png" width="50"/><br>PyTorch</td>
+    <td align="center" width="96"><img src="assets/tech_stack/NLP.png" width="55"/><br>NLP</td>
+    <td align="center" width="96"><img src="assets/tech_stack/ChatGPT.png" width="40"/><br>Prompt Engineering</td>    
   </tr>
 
   <!-- Section 4: Cloud -->
   <tr>
     <td align="center" rowspan="1"><b>Cloud &<br>Deployment</b></td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/aws-icon.svg" width="50"/><br>AWS</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="50"/><br>GCP</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=linux" width="50"/><br>Linux</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" width="50"/><br>Streamlit</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="50"/><br>OpenCV</td>
+    <td align="center" width="96"><img src="assets/tech_stack/AWS.png" width="50"/><br>AWS</td>
+    <td align="center" width="96"><img src="assets/tech_stack/Google_Cloud.png" width="50"/><br>GCP</td>
+    <td align="center" width="96"><img src="assets/tech_stack/Linux.png" width="50"/><br>Linux</td>
+    <td align="center" width="96"><img src="assets/tech_stack/Streamlit.png" width="50"/><br>Streamlit</td>
+    <td align="center" width="96"><img src="assets/tech_stack/OpenCV.png" width="50"/><br>OpenCV</td>
     <td></td>
   </tr>
 
   <!-- Section 5: Tools -->
   <tr>
     <td align="center" rowspan="1"><b>Development<br>Tools</b></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode" width="60"/><br>VS Code</td>
-    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="50"/><br>Jupyter Notebook</td>
-    <td align="center" width="96"><img src="https://colab.research.google.com/img/colab_favicon_256px.png" width="50"/><br>Google Colab</td>
-    <td align="center" width="96"><img src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png" width="60"/><br>Git</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=github" width="60"/><br>GitHub</td>
+    <td align="center" width="96"><img src="assets/tech_stack/VS_Code.png" width="60"/><br>VS Code</td>
+    <td align="center" width="96"><img src="assets/tech_stack/Jupyter_Notebook.png" width="50"/><br>Jupyter Notebook</td>
+    <td align="center" width="96"><img src="assets/tech_stack/Google_Colab.png" width="50"/><br>Google Colab</td>
+    <td align="center" width="96"><img src="assets/tech_stack/Git.png" width="60"/><br>Git</td>
+    <td align="center" width="96"><img src="assets/tech_stack/GitHub.png" width="60"/><br>GitHub</td>
     <td></td>
   </tr>
 
@@ -183,27 +183,27 @@ Deep learning app using transfer learning
     <td align="center" rowspan="1"><b>AWS<br>Cloud Quest</b></td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/f8ae72cb-08af-423e-8f4a-25ab9fb5da88">
-        <img src="https://images.credly.com/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob" width="150" alt="AWS Cloud Quest: Cloud Practitioner"/>
+        <img src="assets/badges_icon/AWS/cloud_practitioner.png" width="150" alt="AWS Cloud Quest: Cloud Practitioner"/>
       </a><br>
     </td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/498b88af-5c39-40fe-87ea-b400364fb364">
-        <img src="https://images.credly.com/images/15fa08e6-ca73-4fa3-94ed-c36f7f157313/blob" width="150" alt="AWS Cloud Quest: Generative AI Practitioner"/>
+        <img src="assets/badges_icon/AWS/gen_ai_practitioner.png" width="150" alt="AWS Cloud Quest: Generative AI Practitioner"/>
       </a><br>
     </td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/88b544ed-700e-4279-b450-50c307d9d086">
-        <img src="https://images.credly.com/images/530be67d-1ce0-46d4-8a36-3f277d5687bc/blob" width="150" alt="AWS Cloud Quest: Data Analytics"/>
+        <img src="assets/badges_icon/AWS/data_analytics.png" width="150" alt="AWS Cloud Quest: Data Analytics"/>
       </a><br>
     </td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/0b3ca972-e595-4b77-b7a3-63499ed85677">
-        <img src="https://images.credly.com/images/0bbd6fa0-937a-4933-9581-d25dd860bb33/blob" width="150" alt="AWS Cloud Quest: Machine Learning"/>
+        <img src="assets/badges_icon/AWS/machine_learning.png" width="150" alt="AWS Cloud Quest: Machine Learning"/>
       </a><br>
     </td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/c65be36f-f5a7-4120-9251-d5bb73f52326">
-        <img src="https://images.credly.com/images/e3f85edd-57d4-4585-9311-7b99b3bc7a75/blob" width="100" alt="AWS Cloud Quest: Generative AI Architect"/>
+        <img src="assets/badges_icon/AWS/gen_ai_architect.png" width="100" alt="AWS Cloud Quest: Generative AI Architect"/>
       </a><br>
     </td>
   </tr>
@@ -213,27 +213,27 @@ Deep learning app using transfer learning
     <td align="center" rowspan="1"><b>Google<br>(Coursera)</b></td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/7fca3991-37d0-4f8c-b279-8986917992d2">
-        <img src="https://images.credly.com/images/d41de2b7-cbc2-47ec-bcf1-ebecbe83872f/GCC_badge_DA_1000x1000.png" width="150" alt="Google Data Analytics Professional Certificate"/>
+        <img src="assets/badges_icon/Google/data_analytics.png" width="150" alt="Google Data Analytics Professional Certificate"/>
       </a><br>
     </td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/d439823f-2151-4ffd-92b6-e8d24c17ed67">
-        <img src="https://images.credly.com/images/9267a387-1a51-4ebe-8c05-976a5ec4c3d0/image.png" width="150" alt="Google Advanced Data Analytics Certificate"/>
+        <img src="assets/badges_icon/Google/advanced_data_analytics.png" width="150" alt="Google Advanced Data Analytics Certificate"/>
       </a><br>
     </td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/fc6cf90a-f2e6-43a1-b2fb-b954f9476a5e">
-        <img src="https://images.credly.com/images/344a1136-8a12-4cd7-983a-5f7a13a438f9/image.png" width="150" alt="Google AI Essentials"/>
+        <img src="assets/badges_icon/Google/ai_essentials.png" width="150" alt="Google AI Essentials"/>
       </a><br>
     </td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/be002a75-cc5d-43a0-ba50-6b522f8edbb4">
-        <img src="https://images.credly.com/images/c72688c2-f32f-4f34-862d-a13a7c5f6294/blob" width="150" alt="Google Prompting Essentials"/>
+        <img src="assets/badges_icon/Google/prompting_essentials.png" width="150" alt="Google Prompting Essentials"/>
       </a><br>
     </td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/09f99f45-ada5-4e99-92ad-b256ee165c50">
-        <img src="assets/ai_professional_badge.gif" width="90" alt="Google AI Professional Certificate"/>
+        <img src="assets/badges_icon/Google/ai_professional_badge.gif" width="90" alt="Google AI Professional Certificate"/>
       </a><br>
     </td>    
   </tr>
@@ -243,27 +243,27 @@ Deep learning app using transfer learning
     <td align="center" rowspan="1"><b>IBM<br>(Coursera & <br>SkillsBuild)</b></td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/71abf200-7269-417b-9352-275eced6e46b">
-        <img src="https://images.credly.com/images/b1902631-f159-4870-bc8a-f61e6843548f/image.png" width="150" alt="IBM SkillsBuild Data Analytics Certificate"/>
+        <img src="assets/badges_icon/IBM/data_analytics.png" width="150" alt="IBM SkillsBuild Data Analytics Certificate"/>
       </a><br>
     </td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/55428c11-a795-4930-b650-3e245f4ac7bc">
-        <img src="assets/intro_to_data_science.png" width="150" alt="Introduction to Data Science Specialization"/>
+        <img src="assets/badges_icon/IBM/intro_to_data_science.png" width="150" alt="Introduction to Data Science Specialization"/>
       </a><br>
     </td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/fb3c44cd-0094-4ec4-b82d-9b4d200c27a6">
-        <img src="https://images.credly.com/images/1437467a-176c-44ab-98c3-f7d446317ed7/Adv_Data_Science_Specialization.png" width="150" alt="Applied Data Science Specialization"/>
+        <img src="assets/badges_icon/IBM/adv_data_science_specialization.png" width="150" alt="Applied Data Science Specialization"/>
       </a><br>
     </td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/a1fd51cb-07f6-4986-a963-a1237e3aa826">
-        <img src="https://images.credly.com/size/680x680/images/0f740f0e-52f0-4ff3-bcac-e8d2ff735c07/image.png" width="150" alt="IBM Data Science Professional Certificate"/>
+        <img src="assets/badges_icon/IBM/data_science.png" width="150" alt="IBM Data Science Professional Certificate"/>
       </a><br>
     </td>
     <td align="center" width="96">
       <a href="https://www.credly.com/badges/161f2583-3da6-4592-b5bf-53442e831337">
-        <img src="https://images.credly.com/images/53d9c47b-c557-40c4-9378-f72c9b52099f/image.png" width="150" alt="Generative AI for Data Scientists Specialization"/>
+        <img src="assets/badges_icon/IBM/gen_ai_for_data_scientists.png" width="150" alt="Generative AI for Data Scientists Specialization"/>
       </a><br>
     </td>   
   </tr>
@@ -271,8 +271,8 @@ Deep learning app using transfer learning
   <!-- Section 4: GirlScript Summer of Code (GSSoC'25) -->
   <tr>
     <td align="center" rowspan="1"><b>GirlScript<br>Summer of Code<br>(GSSoC'25)</b></td>
-    <td align="center" width="96"><img src="https://gssoc-tracker.netlify.app/badges/Explorer-Badge.png" width="150"/><br></td>
-    <td align="center" width="96"><img src="https://gssoc-tracker.netlify.app/badges/Postman-Badge.png" width="150"/><br></td> 
+    <td align="center" width="96"><img src="assets/badges_icon/GSSoC/explorer-badge.png" width="150"/><br></td>
+    <td align="center" width="96"><img src="assets/badges_icon/GSSoC/postman-badge.png" width="150"/><br></td> 
   </tr>
 
 </table>
@@ -286,10 +286,10 @@ Deep learning app using transfer learning
 <table align="center">
   <tr>
     <td align="center" width="80">
-      <a href="mailto:trishitapaul5@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="60" height="50"/></a><br>
+      <a href="mailto:trishitapaul5@gmail.com"><img src="assets/gmail_icon.png" width="60" height="50"/></a><br>
     </td>
     <td align="center" width="80">
-      <a href="https://www.linkedin.com/in/trishitapaul/"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" width="50" height="50"/></a><br>
+      <a href="https://www.linkedin.com/in/trishitapaul/"><img src="assets/LinkedIn_logo.png" width="50" height="50"/></a><br>
     </td>
   </tr>
 </table>
